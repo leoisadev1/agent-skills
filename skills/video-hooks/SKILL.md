@@ -1,6 +1,6 @@
 ---
 name: video-hooks
-description: Write the first lines of a video so viewers know the topic and want the next part. Use for YouTube, Shorts, Reels and TikTok hooks.
+description: "Write the first lines of a video so viewers know the topic and want the next part. Use for YouTube, Shorts, Reels and TikTok hooks."
 ---
 
 # Video hooks

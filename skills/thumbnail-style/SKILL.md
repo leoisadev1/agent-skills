@@ -1,6 +1,6 @@
 ---
 name: thumbnail-style
-description: A clean whiteboard thumbnail look: dark canvas, handwritten headline, real screenshots, one red circle. Use when making a video thumbnail.
+description: "A clean whiteboard thumbnail look: dark canvas, handwritten headline, real screenshots, one red circle. Use when making a video thumbnail."
 ---
 
 # Thumbnail style

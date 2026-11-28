@@ -1,6 +1,6 @@
 ---
 name: launch-video
-description: Plan a 60 second founder launch video: hook, problem, live demo, call to action. Use for product launches and feature demos.
+description: "Plan a 60 second founder launch video: hook, problem, live demo, call to action. Use for product launches and feature demos."
 ---
 
 # Launch video

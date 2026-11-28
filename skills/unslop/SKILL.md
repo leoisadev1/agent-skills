@@ -1,6 +1,6 @@
 ---
 name: unslop
-description: Cut AI tells from any writing before it ships. Use on posts, scripts, emails and docs.
+description: "Cut AI tells from any writing before it ships. Use on posts, scripts, emails and docs."
 ---
 
 # Unslop

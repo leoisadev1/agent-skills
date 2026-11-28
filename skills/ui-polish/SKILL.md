@@ -1,6 +1,6 @@
 ---
 name: ui-polish
-description: Checklist for polishing an interface before calling it done: spacing, type, color, states, mobile. Use when reviewing or finishing UI.
+description: "Checklist for polishing an interface before calling it done: spacing, type, color, states, mobile. Use when reviewing or finishing UI."
 ---
 
 # UI polish

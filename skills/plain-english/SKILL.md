@@ -1,6 +1,6 @@
 ---
 name: plain-english
-description: Restate the last message in plain words with no jargon. Use when an answer is too technical.
+description: "Restate the last message in plain words with no jargon. Use when an answer is too technical."
 ---
 
 # Plain English

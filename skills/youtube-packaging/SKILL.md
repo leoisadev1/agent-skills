@@ -1,6 +1,6 @@
 ---
 name: youtube-packaging
-description: Write a YouTube title and thumbnail as one story. Use before publishing any long-form video.
+description: "Write a YouTube title and thumbnail as one story. Use before publishing any long-form video."
 ---
 
 # YouTube packaging

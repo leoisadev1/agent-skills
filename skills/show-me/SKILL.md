@@ -1,6 +1,6 @@
 ---
 name: show-me
-description: Explain something visually: a diagram, a small tree, or a before/after instead of a wall of text. Use when someone asks to see how it works.
+description: "Explain something visually: a diagram, a small tree, or a before/after instead of a wall of text. Use when someone asks to see how it works."
 ---
 
 # Show me
